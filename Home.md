@@ -4,7 +4,7 @@ Welcome to the AutoPWN-Suite wiki!
 
 AutoPWN Suite is a project for scanning vulnerabilities and exploiting systems automatically.
 
-![Screenshot](images/autopwn.png)
+![Screenshot](https://raw.githubusercontent.com/GamehunterKaan/AutoPWN-Suite/main/images/autopwn.png)
 
 # Installation
 
